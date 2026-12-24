@@ -474,6 +474,7 @@ Browser-based design, prototyping, and CSS effect tools.
 - [ray.so](https://ray.so/) ![GitHub stars](https://img.shields.io/github/stars/raycast/ray-so?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/raycast/ray-so?style=flat) - Beautiful code screenshots by Raycast. ([GitHub](https://github.com/raycast/ray-so))
 - [OmniTools](https://omnitools.app/) ![GitHub stars](https://img.shields.io/github/stars/iib0011/omni-tools?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/iib0011/omni-tools?style=flat) - Self-hostable toolbox of 100+ browser utilities for images, video, PDF, and text. ([GitHub](https://github.com/iib0011/omni-tools))
 - [Jitter](https://jitter.video/) - Motion design tool for animating UI and graphics.
+- [PixelArtHive](https://pixelarthive.com/) - Free browser-based image-to-pixel-art converter and pixel art upscaler with local image processing.
 
 ### Downloadable Design Software
 

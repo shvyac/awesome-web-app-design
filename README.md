@@ -468,6 +468,7 @@ Browser-based design, prototyping, and CSS effect tools.
 - [GrapesJS](https://grapesjs.com/) ![GitHub stars](https://img.shields.io/github/stars/GrapesJS/grapesjs?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/GrapesJS/grapesjs?style=flat) - Open-source web builder framework for drag-and-drop editors. ([GitHub](https://github.com/GrapesJS/grapesjs))
 - [Get Waves](https://getwaves.io/) - SVG wave generator.
 - [Blobmaker](https://www.blobmaker.app/) - Generates organic SVG blob shapes.
+- [Free Bubble Letters](https://freebubbleletters.org/) - Browser-based printable bubble letter and banner generator with 3 bubble fonts, SVG/PDF export, and no sign-up.
 - [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/) - Visual generator for organic border-radius shapes.
 - [Neumorphism.io](https://neumorphism.io/) - Generates soft-UI (neumorphism) CSS.
 - [Glassmorphism](https://glassmorphism.com/) - Generates frosted-glass CSS effects.

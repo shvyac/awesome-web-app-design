@@ -468,6 +468,7 @@ Web サイト、アプリ、UI パターンのギャラリー。
 - [GrapesJS](https://grapesjs.com/) ![GitHub stars](https://img.shields.io/github/stars/GrapesJS/grapesjs?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/GrapesJS/grapesjs?style=flat) - ドラッグ&ドロップ編集を作るオープンソースの Web ビルダーフレームワーク。 ([GitHub](https://github.com/GrapesJS/grapesjs))
 - [Get Waves](https://getwaves.io/) - SVG の波形ジェネレーター。
 - [Blobmaker](https://www.blobmaker.app/) - 有機的な SVG ブロブを生成。
+- [Free Bubble Letters](https://freebubbleletters.org/) - サインアップ不要で使える、3種類のバブルフォントと SVG/PDF 出力に対応したブラウザ上のバブル文字・バナー生成ツール。
 - [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/) - 有機的な border-radius 形状を視覚的に作成。
 - [Neumorphism.io](https://neumorphism.io/) - ソフト UI(ニューモーフィズム)の CSS を生成。
 - [Glassmorphism](https://glassmorphism.com/) - すりガラス風の CSS エフェクトを生成。

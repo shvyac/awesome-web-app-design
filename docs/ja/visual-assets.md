@@ -16,6 +16,7 @@ UI 向けのイラスト、パターン、アバター、背景ジェネレー�
 - [Hero Patterns](https://heropatterns.com/) - 繰り返し使える SVG 背景パターン集。
 - [Pattern Monster](https://pattern.monster/) - シームレスな SVG パターンを作るオンラインジェネレーター。
 - [Boring Avatars](https://boringavatars.com/) ![GitHub stars](https://img.shields.io/github/stars/boringdesigners/boring-avatars?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F09%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/boringdesigners/boring-avatars?style=flat) - 名前からカラフルな SVG アバターを生成(React ライブラリと API)。 ([GitHub](https://github.com/boringdesigners/boring-avatars))
+- [Winkfold](https://winkfold.dev/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/AdityaKodez/winkfold?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/AdityaKodez/winkfold?style=flat) - アニメーション付き SVG アバターの MIT ライセンスのライブラリ(9 パック・180 種類以上)。React・Web Components・無料の URL API に対応し、Boring Avatars の代替として使える。 ([GitHub](https://github.com/AdityaKodez/winkfold))
 - [fffuel](https://www.fffuel.co/) - グラデーション、テクスチャ、図形、ノイズなどの SVG ジェネレーター集。
 - [Mesh Gradient](https://meshgradient.in/) - メッシュグラデーションを作成・ダウンロード。
 

@@ -16,6 +16,7 @@ Illustrations, patterns, avatars, and background generators for interfaces.
 - [Hero Patterns](https://heropatterns.com/) - Repeatable SVG background patterns.
 - [Pattern Monster](https://pattern.monster/) - Online generator for seamless SVG patterns.
 - [Boring Avatars](https://boringavatars.com/) ![GitHub stars](https://img.shields.io/github/stars/boringdesigners/boring-avatars?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F09%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/boringdesigners/boring-avatars?style=flat) - Generates colorful SVG avatars from a name (React library and API). ([GitHub](https://github.com/boringdesigners/boring-avatars))
+- [Winkfold](https://winkfold.dev/) ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/AdityaKodez/winkfold?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/AdityaKodez/winkfold?style=flat) - MIT-licensed library of animated SVG avatars (180+ characters in 9 packs) with React, Web Components, and a free URL API; a drop-in alternative to Boring Avatars. ([GitHub](https://github.com/AdityaKodez/winkfold))
 - [fffuel](https://www.fffuel.co/) - Collection of SVG generators for gradients, textures, shapes, and noise.
 - [Mesh Gradient](https://meshgradient.in/) - Create and download mesh gradients.
 

@@ -8,14 +8,14 @@
 
 - [Pexels](https://www.pexels.com/) - 大規模なクリエイターコミュニティによる無料の写真・動画。
 - [Pixabay](https://pixabay.com/) - 無料の画像、イラスト、ベクター、動画。
-- [Openverse](https://openverse.org/) ![GitHub stars](https://img.shields.io/github/stars/WordPress/openverse?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/WordPress/openverse?style=flat) - オープンライセンスの画像・音声の検索エンジン(WordPress 運営)。 ([GitHub](https://github.com/WordPress/openverse))
+- [Openverse](https://openverse.org/) ![](https://shvyac.github.io/b/WordPress/openverse.svg) - オープンライセンスの画像・音声の検索エンジン(WordPress 運営)。 ([GitHub](https://github.com/WordPress/openverse))
 - [Burst](https://burst.shopify.com/) - Shopify によるビジネス向けの無料写真素材。
 - [Kaboompics](https://kaboompics.com/) - 配色パレット付きのライフスタイル写真。
 - [Gratisography](https://gratisography.com/) - 個性的な高解像度の無料写真。
 - [Life of Pix](https://www.lifeofpix.com/) - 著作権の制約がない高解像度写真。
 - [StockSnap.io](https://stocksnap.io/) - 毎日追加される CC0 の無料写真。
 - [nappy](https://nappy.co/) - 黒人・褐色の人々を写した美しい無料写真。
-- [Lorem Picsum](https://picsum.photos/) ![GitHub stars](https://img.shields.io/github/stars/DMarby/picsum-photos?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/DMarby/picsum-photos?style=flat) - URL で使えるプレースホルダー写真(画像版 Lorem Ipsum)。 ([GitHub](https://github.com/DMarby/picsum-photos))
+- [Lorem Picsum](https://picsum.photos/) ![](https://shvyac.github.io/b/DMarby/picsum-photos.svg) - URL で使えるプレースホルダー写真(画像版 Lorem Ipsum)。 ([GitHub](https://github.com/DMarby/picsum-photos))
 
 ## ストック動画
 
@@ -47,7 +47,7 @@
 - [SVG Wave](https://svgwave.in/) - 重ねた SVG の波を作成。
 - [BGJar](https://bgjar.com/) - 無料の SVG 背景ジェネレーター。
 - [Blobs](https://blobs.app/) - ランダムなブロブ形状を SVG で生成。
-- [Trianglify](https://trianglify.io/) ![GitHub stars](https://img.shields.io/github/stars/qrohlf/trianglify?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/qrohlf/trianglify?style=flat) - ローポリ三角形の背景ジェネレーター(JS ライブラリもあり)。 ([GitHub](https://github.com/qrohlf/trianglify))
+- [Trianglify](https://trianglify.io/) ![](https://shvyac.github.io/b/qrohlf/trianglify.svg) - ローポリ三角形の背景ジェネレーター(JS ライブラリもあり)。 ([GitHub](https://github.com/qrohlf/trianglify))
 - [Storyset](https://storyset.com/) - Freepik によるカスタマイズ・アニメーション可能なイラスト(旧 Stories)。
 - [Vecteezy](https://www.vecteezy.com/) - 無料素材も多いベクターグラフィック集。
 - [Shape Divider](https://www.shapedivider.app/) - Web サイトのセクション区切り用 SVG を作成。
@@ -63,5 +63,5 @@
 - [Shotsnapp](https://shotsnapp.com/) - アプリやサイトのスクリーンショット用デバイスモック。
 - [DeviceShots](https://deviceshots.com/) - 無料のデバイスモックアップ生成ツール。
 - [Pika](https://pika.style/) - 背景や枠をつけてスクリーンショットを見栄えよくする。
-- [Animockup](https://github.com/alyssaxuu/animockup) ![GitHub stars](https://img.shields.io/github/stars/alyssaxuu/animockup?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/alyssaxuu/animockup?style=flat) - ブラウザでアニメーションモックを動画・GIF として作成。
+- [Animockup](https://github.com/alyssaxuu/animockup) ![](https://shvyac.github.io/b/alyssaxuu/animockup.svg) - ブラウザでアニメーションモックを動画・GIF として作成。
 - [Threed](https://threed.io/) - ブラウザでレンダリングする 3D デバイスモック。

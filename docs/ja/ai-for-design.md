@@ -16,6 +16,6 @@ UI デザイン、画像、図を生成する AI ツール。
 
 コーディングエージェントが読み込んで、それに合った UI を生成できるデザインシステムファイル。
 
-- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) ![GitHub stars](https://img.shields.io/github/stars/VoltAgent/awesome-design-md?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?style=flat) - 有名ブランドのデザインシステムを分析した DESIGN.md 集。プロジェクトに置くとエージェントがそのスタイルの UI を生成できる。
-- [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) ![GitHub stars](https://img.shields.io/github/stars/VoltAgent/awesome-claude-design?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/VoltAgent/awesome-claude-design?style=flat) - Claude Design やコーディングエージェント向けのデザインシステムを DESIGN.md 形式で収録。
-- [awesome-design-skills](https://github.com/bergside/awesome-design-skills) ![GitHub stars](https://img.shields.io/github/stars/bergside/awesome-design-skills?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/bergside/awesome-design-skills?style=flat) - Claude Design、Google Stitch、Codex、Cursor などのエージェント向けデザインスキル集。
+- [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) ![](https://shvyac.github.io/b/VoltAgent/awesome-design-md.svg) - 有名ブランドのデザインシステムを分析した DESIGN.md 集。プロジェクトに置くとエージェントがそのスタイルの UI を生成できる。
+- [awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) ![](https://shvyac.github.io/b/VoltAgent/awesome-claude-design.svg) - Claude Design やコーディングエージェント向けのデザインシステムを DESIGN.md 形式で収録。
+- [awesome-design-skills](https://github.com/bergside/awesome-design-skills) ![](https://shvyac.github.io/b/bergside/awesome-design-skills.svg) - Claude Design、Google Stitch、Codex、Cursor などのエージェント向けデザインスキル集。

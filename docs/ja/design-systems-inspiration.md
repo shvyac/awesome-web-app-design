@@ -6,13 +6,13 @@
 
 参考にできる公開デザインシステムと UX の原則。
 
-- [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ![GitHub stars](https://img.shields.io/github/stars/alexpate/awesome-design-systems?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/alexpate/awesome-design-systems?style=flat) - 企業・組織が公開しているデザインシステムの一覧。
+- [awesome-design-systems](https://github.com/alexpate/awesome-design-systems) ![](https://shvyac.github.io/b/alexpate/awesome-design-systems.svg) - 企業・組織が公開しているデザインシステムの一覧。
 - [Material Design 3](https://m3.material.io/) - Google のオープンソースデザインシステム。
 - [Apple Human Interface Guidelines](https://developer.apple.com/design/human-interface-guidelines/) - Apple のデザインガイド(UI キットは Apple Design Resources に)。
-- [Fluent 2](https://fluent2.microsoft.design/) ![GitHub stars](https://img.shields.io/github/stars/microsoft/fluentui?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/microsoft/fluentui?style=flat) - Microsoft のデザインシステムと Fluent UI コンポーネント。 ([GitHub](https://github.com/microsoft/fluentui))
-- [Carbon Design System](https://carbondesignsystem.com/) ![GitHub stars](https://img.shields.io/github/stars/carbon-design-system/carbon?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/carbon-design-system/carbon?style=flat) - IBM のオープンソースデザインシステム。 ([GitHub](https://github.com/carbon-design-system/carbon))
+- [Fluent 2](https://fluent2.microsoft.design/) ![](https://shvyac.github.io/b/microsoft/fluentui.svg) - Microsoft のデザインシステムと Fluent UI コンポーネント。 ([GitHub](https://github.com/microsoft/fluentui))
+- [Carbon Design System](https://carbondesignsystem.com/) ![](https://shvyac.github.io/b/carbon-design-system/carbon.svg) - IBM のオープンソースデザインシステム。 ([GitHub](https://github.com/carbon-design-system/carbon))
 - [Polaris](https://polaris.shopify.com/) - Shopify のデザインシステム(現在は Web Components で提供)。
-- [Primer](https://primer.style/) ![GitHub stars](https://img.shields.io/github/stars/primer/react?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/primer/react?style=flat) - GitHub のデザインシステム。 ([GitHub](https://github.com/primer/react))
+- [Primer](https://primer.style/) ![](https://shvyac.github.io/b/primer/react.svg) - GitHub のデザインシステム。 ([GitHub](https://github.com/primer/react))
 - [Atlassian Design System](https://atlassian.design/) - Atlassian のデザイン基盤とコンポーネント。
 - [Spectrum](https://spectrum.adobe.com/) - Adobe のデザインシステム。
 - [Laws of UX](https://lawsofux.com/) - UI 設計に役立つ心理学の法則集。
@@ -37,4 +37,4 @@ Web サイト、アプリ、UI パターンのギャラリー。
 - [siteInspire](https://www.siteinspire.com/) - Web・インタラクティブデザインの厳選ショーケース。
 - [Bento Grids](https://bentogrids.com/) - ベントーグリッド型レイアウトの厳選集。
 - [Screenlane](https://screenlane.com/) - Web・モバイルの UI 画面集。
-- [awesome-web-desktops](https://github.com/syxanash/awesome-web-desktops) ![GitHub stars](https://img.shields.io/github/stars/syxanash/awesome-web-desktops?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/syxanash/awesome-web-desktops?style=flat) - デスクトップ OS 風にデザインされた Web サイトやポートフォリオ集。
+- [awesome-web-desktops](https://github.com/syxanash/awesome-web-desktops) ![](https://shvyac.github.io/b/syxanash/awesome-web-desktops.svg) - デスクトップ OS 風にデザインされた Web サイトやポートフォリオ集。

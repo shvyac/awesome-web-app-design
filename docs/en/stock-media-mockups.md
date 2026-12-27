@@ -8,14 +8,14 @@ Free photo libraries and placeholder images.
 
 - [Pexels](https://www.pexels.com/) - Free stock photos and videos from a large creator community.
 - [Pixabay](https://pixabay.com/) - Free images, illustrations, vectors, and videos.
-- [Openverse](https://openverse.org/) ![GitHub stars](https://img.shields.io/github/stars/WordPress/openverse?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/WordPress/openverse?style=flat) - Search engine for openly licensed images and audio (by WordPress). ([GitHub](https://github.com/WordPress/openverse))
+- [Openverse](https://openverse.org/) ![](https://shvyac.github.io/b/WordPress/openverse.svg) - Search engine for openly licensed images and audio (by WordPress). ([GitHub](https://github.com/WordPress/openverse))
 - [Burst](https://burst.shopify.com/) - Free stock photos from Shopify, aimed at businesses.
 - [Kaboompics](https://kaboompics.com/) - Lifestyle photos with matching color palettes.
 - [Gratisography](https://gratisography.com/) - Quirky, high-resolution free photos.
 - [Life of Pix](https://www.lifeofpix.com/) - High-resolution photos with no copyright restrictions.
 - [StockSnap.io](https://stocksnap.io/) - Free CC0 photos added daily.
 - [nappy](https://nappy.co/) - Beautiful photos of Black and Brown people, free to use.
-- [Lorem Picsum](https://picsum.photos/) ![GitHub stars](https://img.shields.io/github/stars/DMarby/picsum-photos?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/DMarby/picsum-photos?style=flat) - Placeholder photos by URL, like Lorem Ipsum for images. ([GitHub](https://github.com/DMarby/picsum-photos))
+- [Lorem Picsum](https://picsum.photos/) ![](https://shvyac.github.io/b/DMarby/picsum-photos.svg) - Placeholder photos by URL, like Lorem Ipsum for images. ([GitHub](https://github.com/DMarby/picsum-photos))
 
 ## Stock Videos
 
@@ -47,7 +47,7 @@ Vector illustrations and SVG shape/background generators.
 - [SVG Wave](https://svgwave.in/) - Creates layered SVG waves.
 - [BGJar](https://bgjar.com/) - Free SVG background generator.
 - [Blobs](https://blobs.app/) - Generates random blob shapes as SVG.
-- [Trianglify](https://trianglify.io/) ![GitHub stars](https://img.shields.io/github/stars/qrohlf/trianglify?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/qrohlf/trianglify?style=flat) - Low-poly triangle background generator (also a JS library). ([GitHub](https://github.com/qrohlf/trianglify))
+- [Trianglify](https://trianglify.io/) ![](https://shvyac.github.io/b/qrohlf/trianglify.svg) - Low-poly triangle background generator (also a JS library). ([GitHub](https://github.com/qrohlf/trianglify))
 - [Storyset](https://storyset.com/) - Customizable, animatable illustrations by Freepik (formerly Stories).
 - [Vecteezy](https://www.vecteezy.com/) - Vector graphics with a large free collection.
 - [Shape Divider](https://www.shapedivider.app/) - Custom SVG section dividers for websites.
@@ -63,5 +63,5 @@ Device frames, browser frames, and screenshot beautifiers.
 - [Shotsnapp](https://shotsnapp.com/) - Device mockups for app and website screenshots.
 - [DeviceShots](https://deviceshots.com/) - Free device mockup generator.
 - [Pika](https://pika.style/) - Beautifies screenshots with backgrounds and frames.
-- [Animockup](https://github.com/alyssaxuu/animockup) ![GitHub stars](https://img.shields.io/github/stars/alyssaxuu/animockup?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/alyssaxuu/animockup?style=flat) - Creates animated mockups as video or GIF in the browser.
+- [Animockup](https://github.com/alyssaxuu/animockup) ![](https://shvyac.github.io/b/alyssaxuu/animockup.svg) - Creates animated mockups as video or GIF in the browser.
 - [Threed](https://threed.io/) - 3D device mockups rendered in the browser.
